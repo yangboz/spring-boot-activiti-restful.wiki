@@ -12,4 +12,4 @@ Welcome to the spring-boot-activiti-restful wiki!
 
 聊天機器人的崛起，反映的是「使用者對於需要逐一下載不同商家的App感到疲乏」，
 
-### iTradeKnowledgeMapping(智能化贸易知识图谱)
+### iTradeKnowledgeGraph(智能化贸易知识图谱)
