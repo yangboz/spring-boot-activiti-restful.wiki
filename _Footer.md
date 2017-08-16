@@ -1,1 +1,1 @@
-iTradeWorkflow，iTradeChatbot,iTradeKnowledgeMapping
+iTradeWorkflow，iTradeChatbot,iTradeKnowledgeGraph
