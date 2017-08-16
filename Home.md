@@ -1,7 +1,7 @@
 Welcome to the spring-boot-activiti-restful wiki!
 
-### iTradeWorkflow
+### iTradeWorkflow(智能化贸易流程)
 
-### iTradeChatbot
+### iTradeChatbot(智能化贸易聊天机器人)
 
-### iTradeKnowledgeMapping
+### iTradeKnowledgeMapping(智能化贸易知识图谱)
